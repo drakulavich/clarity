@@ -19,6 +19,7 @@ RUNTIME_FILES = [
     ROOT / "references" / "longform.md",
     ROOT / "references" / "medium.md",
     ROOT / "references" / "review.md",
+    ROOT / "references" / "ru.md",
 ]
 REQUIRED_FILES = RUNTIME_FILES + [
     ROOT / "commands" / "clarity-interview.md",

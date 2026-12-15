@@ -230,6 +230,7 @@ references/interview.md      questions that get an author's own material onto th
 references/edit.md           editing diagnoses and fidelity safeguards
 references/longform.md       positive craft for essays, articles, talks, and narrative
 references/medium.md         exceptions for docs, academic, messages, UI, and other media
+references/ru.md             calques, borrowings and false positives in Russian prose
 references/review.md         review format and verdicts
 evals/cases.json             shared behavioral cases and preservation requirements
 evals/JUDGE.md               blinded comparison protocol
