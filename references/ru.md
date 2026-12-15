@@ -13,9 +13,9 @@ maps onto an English one word by word, ask who does what and say that afresh.
 
 ```txt
 Я поддерживаю небольшую утилиту для этого     Для этого я веду небольшую утилиту
-Убедитесь, что вы сохранили ваш файл          Сохраните файл
+Убедитесь, что вы сохранили ваш файл          Убедитесь, что файл сохранён
 Вы можете найти подробности в README          Подробности в README
-Тест держит это поведение                     Тест проверяет это поведение
+Тест держит это поведение                     Тест закрепляет это поведение
 ```
 
 **`Ваш` for the reader's own things.** Russian drops the possessive or uses `свой`:
@@ -26,14 +26,15 @@ maps onto an English one word by word, ask who does what and say that afresh.
 `потому что`, `поэтому`, `но`. Look at paragraphs with several dashes first.
 
 **Participle chains.** «Проверка, запускающаяся при изменении, затрагивающем установщик» →
-«Проверка запускается, когда меняется установщик». One participle is fine.
+«Проверка запускается, когда изменение затрагивает установщик». One participle is fine.
 
 **Invented borrowings.** A transliterated English word that the reader has never met makes them
 translate it back. Use the Russian word or name the thing:
 
 ```txt
-журни    путь пользователя          лейн    задание CI
-хунк     фрагмент правки            мерж    слияние
+журни    путь пользователя
+хунк     фрагмент правки
+мерж     слияние
 ```
 
 Keep a borrowing that the author uses or that the trade has settled on: `баг`, `тикет`, `коммит`.
