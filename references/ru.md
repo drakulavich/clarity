@@ -45,10 +45,6 @@ Do not purge them for purity.
 **Labels without a meaning.** An internal number, a flag or an English term needs a few words on
 first use: what it is, then its name.
 
-**Officialese.** A verb turned into a noun: «осуществить проверку» → «проверить»; «для обеспечения
-возможности запуска» → «чтобы запускалось». `Является` and `данный` belong in contracts and
-standards; a single one elsewhere is not a finding.
-
 ## What is not a defect
 
 - the dash in place of the missing verb: «Москва — столица»;
