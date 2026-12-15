@@ -3,7 +3,7 @@ name: clarity
 description: "Draft, rewrite, or review reader-facing prose so it is specific, useful, and recognizably the author's without inventing facts or performing humanness. Use for essays, articles, newsletters, documentation, talks, launch copy, and other important prose that feels generic, hollow, or AI-shaped. Supports co-write, rewrite, review, and lint modes."
 license: MIT
 metadata:
-  version: "0.2.1"
+  version: "0.3.0"
 ---
 
 # Clarity
@@ -45,6 +45,8 @@ long-form prose, also read `references/longform.md`.
 For academic, legal, medical, safety, reference, procedural, marketing, email, UI, speech,
 slides, fiction, or narrative, also read `references/medium.md`. Medium and explicit user
 requirements outrank house preferences.
+
+For Russian text in any mode, also read `references/ru.md`.
 
 ## Shared safeguards
 
